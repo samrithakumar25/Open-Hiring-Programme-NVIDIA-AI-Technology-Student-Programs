@@ -1,4 +1,4 @@
-name = "Sanjai R"
+name = "SAMRITHA K"
 age = 19
 cgpa = 8.5
 know_python = True
